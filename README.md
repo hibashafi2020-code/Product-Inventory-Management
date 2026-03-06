@@ -20,4 +20,4 @@ The system allows users to manage product inventory using REST APIs.
 - JWT Authentication
 
 ## Demo Video
-Demo video link will be added here.
+https://drive.google.com/file/d/1lt60FtEtbYsa1YTDc2wmisFEEXR41yco/view?usp=sharing
